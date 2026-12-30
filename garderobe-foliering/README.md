@@ -1,24 +1,21 @@
-# ENERGY Fitness – forslag til garderobefoliering
+# Damegarderobe – to silhuettversjoner
 
-Tre konseptpar for merking av herre- og damegarderobe. Hvert forslag inneholder en herre- og damevariant.
+To nye forslag der en stor kvinnesilhuett dekker et vertikalt felt over halve dørbredden. De forrige piktogramforslagene er erstattet av disse versjonene.
 
-## Format og antagelse
+## Versjoner
 
-«Halve siden av døren» er tolket som et vertikalt felt over halve dørbredden. Decal-filene har eksempelmålet 450 × 2100 mm, som tilsvarer halve bredden på en 900 × 2100 mm dør. Mål faktisk dør og tilpass filene før produksjon.
+1. **Lys versjon:** Mørk, stående kvinnesilhuett med hånden i hoften på kremfarget bakgrunn.
+2. **Mørk versjon:** Stor oransje kvinnesilhuett bakfra på mørk bakgrunn.
 
-## Forslag
-
-1. **Klassisk:** Mørk bakgrunn, tydelige piktogrammer og høye kontraster.
-2. **Aktiv:** Oransje/gul bakgrunn og treningssilhuetter med utstyr.
-3. **Minimal:** Lys bakgrunn, garderobeskap og enkle herre-/damesymboler.
+Begge har ENERGY-merking øverst og tydelig DAMER/GARDEROBE-tekst nederst. Eksempelmålet er 450 × 2100 mm. Mål døren og tilpass formatet før produksjon.
 
 ## Filer
 
-- `ENERGY_garderobe_3_forslag.pdf`: Samlet visning av alle tre forslagene.
-- `visning/`: PNG- og SVG-visninger av forslagene på dør.
-- `vektor/`: Seks separate decal-filer i skalerbar SVG.
-- `pdf/`: Separate decal-PDF-er og visnings-PDF-er.
+- `ENERGY_dame_silhuett_2_versjoner.pdf`: Sammenligning og separate decal-sider.
+- `visning/dame-silhuett-2-versjoner.png`: Begge versjonene på dør.
+- `visning/dame-silhuett-versjon-1.png` og `...-2.png`: Separate decal-forhåndsvisninger.
+- `vektor/`: Skalerbare SVG-filer.
+- `pdf/`: Separate PDF-filer.
+- `KILDER.md`: Kilde- og lisensinformasjon.
 
-Tekst er konvertert til vektorbaner. Farger: ENERGY-oransje `#E86826`, gull `#F8A818`, mørk `#181818` og krem `#FEF6EC`.
-
-Dette er designforslag, ikke produksjonsklar foliering. Avklar bleed, kuttekontur, materialtype, monteringsflate og endelige mål med folieringsleverandøren. Forslag 3 kan også vurderes som skåret folie uten full bakgrunn.
+Dette er designforslag. Avklar endelige mål, bleed, kuttekontur og materialtype med folieringsleverandøren.
